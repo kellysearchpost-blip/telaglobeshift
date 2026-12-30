@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "951149081643",
+    "project_id": "telaglobeshift",
+    "storage_bucket": "telaglobeshift.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951149081643:android:be3c70749952c12901e66e",
+        "android_client_info": {
+          "package_name": "com.example.telaglobeshift_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5UnezoN8O82jMapJZramO2NkdHBgYPy0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951149081643:android:5c3a1f1810d364ac01e66e",
+        "android_client_info": {
+          "package_name": "com.example.telaglobeshift_employee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5UnezoN8O82jMapJZramO2NkdHBgYPy0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951149081643:android:bc48ee4e8b5b6e2401e66e",
+        "android_client_info": {
+          "package_name": "com.telaglobeshift.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5UnezoN8O82jMapJZramO2NkdHBgYPy0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
