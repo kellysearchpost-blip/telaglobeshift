@@ -1,0 +1,42 @@
+workflows:
+  employee-ios:
+    name: TelaglobeShift Employee iOS
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    working_directory: telaglobeshift_employee
+
+    environment:
+      flutter: 3.44.1
+      xcode: latest
+      cocoapods: default
+
+    scripts:
+      - name: Get Flutter packages
+        script: flutter pub get
+
+      - name: Build Employee iOS
+        script: flutter build ios --release --no-codesign
+
+    artifacts:
+      - build/ios/iphoneos/*.app
+
+  admin-ios:
+    name: TelaglobeShift Admin iOS
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    working_directory: telaglobeshift_admin
+
+    environment:
+      flutter: 3.44.1
+      xcode: latest
+      cocoapods: default
+
+    scripts:
+      - name: Get Flutter packages
+        script: flutter pub get
+
+      - name: Build Admin iOS
+        script: flutter build ios --release --no-codesign
+
+    artifacts:
+      - build/ios/iphoneos/*.app
